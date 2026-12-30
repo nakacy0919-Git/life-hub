@@ -25,6 +25,12 @@
         "detail": "次回セッションの確認",
         "done": false,
         "priority": "今週"
+      },
+      {
+        "title": "ChatGPT Plus解約",
+        "detail": "2027年1月22日が解約予定日。それまでに解約手続きを確認",
+        "done": false,
+        "priority": "今週"
       }
     ],
     "events": [
@@ -163,6 +169,12 @@
       {
         "title": "授業案を整理",
         "detail": "新しい英語活動のアイデア",
+        "done": false,
+        "priority": "今週"
+      },
+      {
+        "title": "ChatGPT Plus解約",
+        "detail": "2027年1月22日が解約予定日。それまでに解約手続きを確認",
         "done": false,
         "priority": "今週"
       }
