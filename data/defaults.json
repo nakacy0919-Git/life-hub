@@ -1,24 +1,243 @@
 {
   "version": 1,
   "teacher": {
-    "tasks": [{"title":"授業準備","detail":"授業案・教材の確認","done":false,"priority":"今日"},{"title":"課題提出確認","detail":"Copeak・PicSpeak","done":false,"priority":"今日"},{"title":"保護者連絡","detail":"必要な連絡を整理","done":false,"priority":"今週"},{"title":"国際交流準備","detail":"次回セッションの確認","done":false,"priority":"今週"}],
-    "events":[{"time":"08:35","title":"朝のSHR","detail":"出欠・連絡事項","date":""},{"time":"09:00","title":"英コミⅢ","detail":"授業準備の確認","date":""},{"time":"10:00","title":"論理表現Ⅱ","detail":"英語表現・演習","date":""},{"time":"16:00","title":"国際交流部","detail":"セッション準備","date":""}],
-    "prep":[{"title":"教材・スライドを確認","done":false},{"title":"ワークシートを準備","done":false},{"title":"活動の指示を整理","done":false}],
-    "submission":{"submitted":0,"total":0,"label":"提出状況"},
-    "notice":"", "notices":[],
-    "exchange":{"title":"Global Classroom","detail":"次回セッションのテーマ・日程を登録","date":"","time":"21:00","url":"https://gcc.pic-speak-story.com"},
-    "links":[{"title":"Copeak","detail":"音読・発音練習","url":""},{"title":"PicSpeak","detail":"英語スピーキング","url":""},{"title":"VocaDash","detail":"語彙学習","url":""},{"title":"GCC","detail":"国際交流","url":"https://gcc.pic-speak-story.com"}]
+    "tasks": [
+      {
+        "title": "授業準備",
+        "detail": "授業案・教材の確認",
+        "done": false,
+        "priority": "今日"
+      },
+      {
+        "title": "課題提出確認",
+        "detail": "Copeak・PicSpeak",
+        "done": false,
+        "priority": "今日"
+      },
+      {
+        "title": "保護者連絡",
+        "detail": "必要な連絡を整理",
+        "done": false,
+        "priority": "今週"
+      },
+      {
+        "title": "国際交流準備",
+        "detail": "次回セッションの確認",
+        "done": false,
+        "priority": "今週"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:35",
+        "title": "朝のSHR",
+        "detail": "出欠・連絡事項",
+        "date": "",
+        "category": "校務"
+      },
+      {
+        "time": "09:00",
+        "title": "英コミⅢ",
+        "detail": "授業準備の確認",
+        "date": "",
+        "category": "授業"
+      },
+      {
+        "time": "10:00",
+        "title": "論理表現Ⅱ",
+        "detail": "英語表現・演習",
+        "date": "",
+        "category": "授業"
+      },
+      {
+        "time": "16:00",
+        "title": "国際交流部",
+        "detail": "セッション準備",
+        "date": "",
+        "category": "国際交流"
+      }
+    ],
+    "prep": [
+      {
+        "title": "教材・スライドを確認",
+        "done": false
+      },
+      {
+        "title": "ワークシートを準備",
+        "done": false
+      },
+      {
+        "title": "活動の指示を整理",
+        "done": false
+      }
+    ],
+    "submission": {
+      "submitted": 0,
+      "total": 0,
+      "label": "提出状況"
+    },
+    "notice": "",
+    "notices": [],
+    "exchange": {
+      "title": "Global Classroom",
+      "detail": "次回セッションのテーマ・日程を登録",
+      "date": "",
+      "time": "21:00",
+      "url": "https://gcc.pic-speak-story.com"
+    },
+    "links": [
+      {
+        "title": "Copeak",
+        "detail": "音読・発音練習",
+        "url": ""
+      },
+      {
+        "title": "PicSpeak",
+        "detail": "英語スピーキング",
+        "url": ""
+      },
+      {
+        "title": "VocaDash",
+        "detail": "語彙学習",
+        "url": ""
+      },
+      {
+        "title": "GCC",
+        "detail": "国際交流",
+        "url": "https://gcc.pic-speak-story.com"
+      }
+    ],
+    "deadlines": []
   },
   "creator": {
-    "projects":[{"title":"Copeak","detail":"音読・発音・リーディング診断","progress":0,"status":"未設定","url":""},{"title":"VocaDash","detail":"語彙・例文画像・学習コンテンツ","progress":0,"status":"未設定","url":""},{"title":"PicSpeak","detail":"画像・英語スピーキング","progress":0,"status":"未設定","url":""},{"title":"Global Classroom Connect","detail":"国際交流・セッション運営","progress":0,"status":"未設定","url":"https://github.com/nakacy0919-Git/global-classroom-connect"},{"title":"Tracegram","detail":"英文構造・文法学習","progress":0,"status":"未設定","url":""}],
-    "tasks":[{"title":"音読診断UI","detail":"デザイン案・操作性の確認","done":false,"priority":"今日"},{"title":"例文画像の登録確認","detail":"画像と語彙データの照合","done":false,"priority":"今週"},{"title":"授業案を整理","detail":"新しい英語活動のアイデア","done":false,"priority":"今週"}],
-    "board":[{"title":"英語×国際交流の活動案","status":"idea"},{"title":"アプリのUI改善","status":"idea"},{"title":"新機能の試作","status":"doing"}],
-    "ideas":[{"title":"英語×国際交流","detail":"共通テーマで海外の生徒と英語で交流する活動。"},{"title":"音読データの活用","detail":"授業での成長を振り返る方法を検討。"}],
-    "assistants":[{"title":"Dot","detail":"日々のタスク整理・開発計画","status":"連携未設定"},{"title":"Muse","detail":"授業案・教材づくり","status":"連携未設定"}],
-    "milestones":[]
+    "projects": [
+      {
+        "title": "Copeak",
+        "detail": "音読・発音・リーディング診断",
+        "progress": 0,
+        "status": "未設定",
+        "url": ""
+      },
+      {
+        "title": "VocaDash",
+        "detail": "語彙・例文画像・学習コンテンツ",
+        "progress": 0,
+        "status": "未設定",
+        "url": ""
+      },
+      {
+        "title": "PicSpeak",
+        "detail": "画像・英語スピーキング",
+        "progress": 0,
+        "status": "未設定",
+        "url": ""
+      },
+      {
+        "title": "Global Classroom Connect",
+        "detail": "国際交流・セッション運営",
+        "progress": 0,
+        "status": "未設定",
+        "url": "https://github.com/nakacy0919-Git/global-classroom-connect"
+      },
+      {
+        "title": "Tracegram",
+        "detail": "英文構造・文法学習",
+        "progress": 0,
+        "status": "未設定",
+        "url": ""
+      }
+    ],
+    "tasks": [
+      {
+        "title": "音読診断UI",
+        "detail": "デザイン案・操作性の確認",
+        "done": false,
+        "priority": "今日"
+      },
+      {
+        "title": "例文画像の登録確認",
+        "detail": "画像と語彙データの照合",
+        "done": false,
+        "priority": "今週"
+      },
+      {
+        "title": "授業案を整理",
+        "detail": "新しい英語活動のアイデア",
+        "done": false,
+        "priority": "今週"
+      }
+    ],
+    "board": [
+      {
+        "title": "英語×国際交流の活動案",
+        "status": "idea"
+      },
+      {
+        "title": "アプリのUI改善",
+        "status": "idea"
+      },
+      {
+        "title": "新機能の試作",
+        "status": "doing"
+      }
+    ],
+    "ideas": [
+      {
+        "title": "英語×国際交流",
+        "detail": "共通テーマで海外の生徒と英語で交流する活動。"
+      },
+      {
+        "title": "音読データの活用",
+        "detail": "授業での成長を振り返る方法を検討。"
+      }
+    ],
+    "assistants": [
+      {
+        "title": "Dot",
+        "detail": "日々のタスク整理・開発計画",
+        "status": "連携未設定"
+      },
+      {
+        "title": "Muse",
+        "detail": "GitHubの公開用更新フィード・授業案",
+        "status": "GitHub更新対応"
+      }
+    ],
+    "milestones": []
   },
   "home": {
-    "events":[],"tasks":[{"title":"洗濯","done":false},{"title":"ゴミ出し","done":false},{"title":"宅配確認","done":false}],
-    "shopping":[{"title":"牛乳","done":false},{"title":"たまご","done":false}],"memo":"","weekend":{"title":"週末のお出かけ","detail":"行きたい場所・楽しみな予定をメモ","url":""}
+    "events": [],
+    "tasks": [
+      {
+        "title": "洗濯",
+        "done": false
+      },
+      {
+        "title": "ゴミ出し",
+        "done": false
+      },
+      {
+        "title": "宅配確認",
+        "done": false
+      }
+    ],
+    "shopping": [
+      {
+        "title": "牛乳",
+        "done": false
+      },
+      {
+        "title": "たまご",
+        "done": false
+      }
+    ],
+    "memo": "",
+    "weekend": {
+      "title": "週末のお出かけ",
+      "detail": "行きたい場所・楽しみな予定をメモ",
+      "url": ""
+    },
+    "meals": [],
+    "deadlines": []
   }
 }
